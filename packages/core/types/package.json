@@ -34,8 +34,8 @@
     "dist/"
   ],
   "scripts": {
-    "build": "run -T run-s clean build:types",
-    "build:types": "run -T tsc -p tsconfig.build.json",
+    "build": "node init && run -T run-s clean build:types",
+    "build:types": "node init && run -T tsc -p tsconfig.build.json",
     "clean": "run -T rimraf ./dist",
     "doc:ts": "typedoc",
     "doc:ts:watch": "typedoc --watch",

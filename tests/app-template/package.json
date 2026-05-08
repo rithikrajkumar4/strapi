@@ -5,9 +5,9 @@
   "description": "E2E template application",
   "license": "MIT",
   "scripts": {
-    "build": "strapi build",
+    "build": "node init && strapi build",
     "develop": "strapi develop",
-    "start": "strapi start",
+    "start": "node init && strapi start",
     "strapi": "strapi"
   },
   "dependencies": {
