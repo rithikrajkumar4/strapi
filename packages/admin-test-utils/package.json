@@ -66,9 +66,9 @@
   "source": "./src/index.ts",
   "types": "./dist/index.d.ts",
   "scripts": {
-    "build": "run -T run-p build:code build:types",
-    "build:code": "run -T  rollup -c",
-    "build:types": "run -T tsc -p tsconfig.build.json --emitDeclarationOnly",
+    "build": "node init && run -T run-p build:code build:types",
+    "build:code": "node init && run -T  rollup -c",
+    "build:types": "node init && run -T tsc -p tsconfig.build.json --emitDeclarationOnly",
     "watch": "run -T run-p watch:code watch:types",
     "watch:code": "run -T rollup -c -w",
     "watch:types": "run -T tsc -p tsconfig.build.json --emitDeclarationOnly -w",
