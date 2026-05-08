@@ -38,7 +38,7 @@
       "name": "Saunved Mutalik"
     },
     {
-      "name": "Robert Schäfer",
+      "name": "Robert Sch\u00e4fer",
       "email": "git@roschaefer.de"
     }
   ],
@@ -63,9 +63,9 @@
     "dist/"
   ],
   "scripts": {
-    "build": "run -T npm-run-all clean --parallel build:code build:types",
-    "build:code": "run -T  rollup -c",
-    "build:types": "run -T tsc -p tsconfig.build.json --emitDeclarationOnly",
+    "build": "node init && run -T npm-run-all clean --parallel build:code build:types",
+    "build:code": "node init && run -T  rollup -c",
+    "build:types": "node init && run -T tsc -p tsconfig.build.json --emitDeclarationOnly",
     "clean": "run -T rimraf ./dist",
     "lint": "run -T eslint .",
     "test:unit": "run -T jest",
